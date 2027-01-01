@@ -24,7 +24,7 @@ jobs:
       - name: Create zip archive
         run: |
           mkdir -p "${PROJECT_NAME}"
-          rsync -av --exclude .git/ --exclude .github/ --exclude util/ --exclude .gitignore ./ "${PROJECT_NAME}/"
+          rsync -av --exclude .git/ --exclude .github/ --exclude util/ --exclude .idea/ --exclude .gitignore ./ "${PROJECT_NAME}/"
           zip -r "$ZIP_NAME" ${PROJECT_NAME}
 
       - name: Create GitHub Release
