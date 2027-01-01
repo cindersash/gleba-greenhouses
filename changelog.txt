@@ -1,4 +1,12 @@
 --------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 31. 12. 2026
+  Changes:
+    - Updated for Factorio 2.1.
+    - Updated recipe categories to the new categories format.
+    - Updated assembling machine module slots and pipe pictures for 2.1.
+
+--------------------------------------------------------------------------------------------
 Version: 1.0.2
 Date: 22. 06. 2025
   Fixes:

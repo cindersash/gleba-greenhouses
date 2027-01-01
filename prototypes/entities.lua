@@ -1,4 +1,6 @@
+local util = require("util")
 local sounds = require("__base__.prototypes.entity.sounds")
+local assembler_pictures = require("__base__.prototypes.entity.assembler-pictures")
 
 data:extend({
   {
@@ -37,15 +39,13 @@ data:extend({
     fluid_boxes = {
       {
         production_type = "input",
-        pipe_picture = assembler3pipepictures(),
+        pipe_picture = util.table.deepcopy(assembler_pictures.assembler3pipepictures),
         pipe_covers = pipecoverspictures(),
         volume = 1000,
         pipe_connections = {{ flow_direction = "input", direction = defines.direction.north, position = {0, -1} }}
       },
     },
-    module_specification = {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "speed", "productivity", "pollution"},
     graphics_set = {
         animation = {
@@ -111,15 +111,13 @@ data:extend({
     fluid_boxes = {
       {
         production_type = "input",
-        pipe_picture = assembler3pipepictures(),
+        pipe_picture = util.table.deepcopy(assembler_pictures.assembler3pipepictures),
         pipe_covers = pipecoverspictures(),
         volume = 1000,
         pipe_connections = {{ flow_direction = "input", direction = defines.direction.north, position = {0, -1} }}
       },
     },
-    module_specification = {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "speed", "productivity", "pollution"},
     graphics_set = {
         animation = {
